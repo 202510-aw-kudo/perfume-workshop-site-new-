@@ -296,6 +296,7 @@ html[lang="ja"] .language-option {
     min-height: min(88vh, 860px);
     display: flex;
     align-items: center;
+    justify-content: flex-end;
     overflow: hidden;
     background: linear-gradient(180deg, rgba(42, 30, 24, 0.1), rgba(42, 30, 24, 0.28));
 }
@@ -304,7 +305,7 @@ html[lang="ja"] .language-option {
     content: "";
     position: absolute;
     inset: 0;
-    background: url("perfume-images/hero.png") center center / cover no-repeat;
+    background: url("perfume-images/hero.png") 34% center / cover no-repeat;
     filter: brightness(1.08) saturate(0.94) sepia(0.05);
     transform: scale(1.02);
 }
@@ -321,8 +322,13 @@ html[lang="ja"] .language-option {
 .hero-content {
     position: relative;
     z-index: 1;
-    padding: 138px 0 122px;
-    max-width: 700px;
+    padding: 138px 56px 122px 0;
+    max-width: 620px;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
 }
 
 .hero-content::before {
@@ -390,6 +396,7 @@ html[lang="ja"] .language-option {
     flex-wrap: wrap;
     gap: 12px;
     margin-top: 28px;
+    justify-content: flex-start;
 }
 
 .hero-meta span {
@@ -405,6 +412,7 @@ html[lang="ja"] .language-option {
 .hero-actions {
     display: flex;
     align-items: center;
+    justify-content: flex-start;
     gap: 14px;
     margin-top: 32px;
 }
